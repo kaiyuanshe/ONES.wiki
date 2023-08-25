@@ -1,5 +1,10 @@
 # 信息技术 开源 术语与综述
 
+<div align=center>
+<img src="https://github.com/kaiyuanshe/ONES/assets/15010826/363fb0a2-fef9-4831-a677-9a3d97c33ad8" width="800px">
+</div>
+
+
 ## 1 范围
 
 本文件界定了信息技术开源相应术语和定义，给出了开源综述。
