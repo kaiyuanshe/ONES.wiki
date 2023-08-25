@@ -8,7 +8,7 @@ Welcome to the ONES Group wiki!
 <img src="https://github.com/kaiyuanshe/ONES/assets/15010826/e9123d98-fd15-4d37-83a6-4bcf1b1e6d94" width="600px">
 </div>
 
-* [《信息技术 开源 术语与综述》](https://github.com/kaiyuanshe/ONES/wiki/Information-technology-Open-source-Terminology-and-overview)
+* [《信息技术 开源 术语与综述》](https://github.com/kaiyuanshe/ONES/wiki/1269-Terminology-and-overview)
 * 《信息技术 开源 元数据通用要求》
 * 《信息技术 开源治理 第 1 部分：总体框架》
 * 《信息技术 开源治理 第 2 部分：企业治理评估模型》
