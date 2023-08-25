@@ -11,7 +11,7 @@ Welcome to the ONES Group wiki!
 * [《信息技术 开源 术语与综述》](https://github.com/kaiyuanshe/ONES/wiki/Information-technology-Open-source-Terminology-and-overview)
 * 《信息技术 开源 元数据通用要求》
 * 《信息技术 开源治理 第 1 部分：总体框架》
-* 《信息技术 开源治理 第2部分：企业治理评估模型》
-* 《信息技术 开源治理 第3部分：社区治理与运营》
+* 《信息技术 开源治理 第 2 部分：企业治理评估模型》
+* 《信息技术 开源治理 第 3 部分：社区治理与运营》
 * 《信息技术 开源治理 第 4 部分：项目评估模型》
-* 《信息技术 开源治理 第5部分：开源贡献者评价模型》
+* 《信息技术 开源治理 第 5 部分：开源贡献者评价模型》
