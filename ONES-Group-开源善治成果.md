@@ -2,7 +2,7 @@
 
 首批发布的是开源社核心成员主要参与的由标准院牵头的“开源治理系列标准”。
 
-* 《信息技术 开源 术语与综述》
+* [《信息技术 开源 术语与综述》](https://github.com/kaiyuanshe/ONES/wiki/Information-technology-Open-source-Terminology-and-overview)
 * 《信息技术 开源 元数据通用要求》
 * 《信息技术 开源治理 第 1 部分：总体框架》
 * 《信息技术 开源治理 第2部分：企业治理评估模型》
