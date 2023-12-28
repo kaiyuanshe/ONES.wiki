@@ -1,5 +1,12 @@
 **1、文档**
 * [OpenDigger 技术报告](https://github.com/X-lab2017/open-research/files/12237903/Opendigger.-.pdf)
+* [如何评价一个开源项目（一、活跃度）](http://blog.frankzhao.cn/how_to_measure_open_source_1/)
+* [如何评价一个开源项目（二、影响力）](http://blog.frankzhao.cn/how_to_measure_open_source_2/)
+* [如何评价一个开源项目（三、价值流网络）](http://blog.frankzhao.cn/how_to_measure_open_source_3/)
+* [开源码力榜背后的算法模型](https://blog.frankzhao.cn/algorithm_behind_hacking_force/)
+* [开放协作的世界里，每一份贡献都值得回报](https://blog.frankzhao.cn/how_to_measure_open_source_4/)
+* [基于 OpenRank 的开源项目内开发者贡献评价](https://blog.frankzhao.cn/openrank_in_project/)
+* [OpenRank 算法实现优化历程](https://blog.frankzhao.cn/openrank_optimize/)
 
 **2、视频**
 * [OpenRank： 一种开源社区贡献计算方法](https://www.bilibili.com/video/BV1kk4y1478h/)
