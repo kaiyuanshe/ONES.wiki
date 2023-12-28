@@ -16,3 +16,9 @@
 * [OpenRank 应用：NPM 开源生态网络分析](https://www.bilibili.com/video/BV1ge4y1H7QW/)
 
 **3、论文**
+* OpenRank position paper
+* [OpenDigger position paper](https://arxiv.org/abs/2311.15204)
+* [OpenPerf position paper](https://arxiv.org/abs/2311.15212)
+
+4、大赛
+* [开放原子2023 OpenSODA 大赛](https://atomgit.com/x-lab/OpenSODA)
