@@ -20,5 +20,5 @@
 * [OpenDigger position paper](https://arxiv.org/abs/2311.15204)
 * [OpenPerf position paper](https://arxiv.org/abs/2311.15212)
 
-4、大赛
+**4、大赛**
 * [开放原子2023 OpenSODA 大赛](https://atomgit.com/x-lab/OpenSODA)
