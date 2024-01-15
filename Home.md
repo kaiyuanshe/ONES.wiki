@@ -2,7 +2,12 @@ Welcome to the ONES Group wiki!
 
 本 Wiki 页面用来长期发布、优化与宣传 ONES Group 主导与参加的各类开源治理的成果（开源善治）。欢迎大家一起来宣传与反馈~
 
-首批发布的是开源社核心成员主要参与的由标准院牵头的“开源治理系列标准”。
+首批发布的是开源社核心成员主要参与的由标准院牵头的“开源治理系列标准”，目前已经正式发布：
+* [信息技术 开源治理 第1部分：总体框架](https://www.ttbz.org.cn/StandardManage/Detail/86619/)
+* [信息技术 开源治理 第2部分：企业治理评估模型](https://www.ttbz.org.cn/StandardManage/Detail/101697/)
+* [信息技术 开源治理 第3部分：社区治理框架](https://www.ttbz.org.cn/StandardManage/Detail/101699/)
+* [信息技术 开源治理 第4部分：项目评估模型](https://www.ttbz.org.cn/StandardManage/Detail/86620/)
+* [信息技术 开源治理 第5部分：开源贡献者评估模型](https://www.ttbz.org.cn/StandardManage/Detail/101704/)
 
 <div align=center>
 <img src="https://github.com/kaiyuanshe/ONES/assets/15010826/e9123d98-fd15-4d37-83a6-4bcf1b1e6d94" width="600px">
