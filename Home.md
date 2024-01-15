@@ -8,10 +8,14 @@ Welcome to the ONES Group wiki!
 * [信息技术 开源治理 第3部分：社区治理框架](https://www.ttbz.org.cn/StandardManage/Detail/101699/)
 * [信息技术 开源治理 第4部分：项目评估模型](https://www.ttbz.org.cn/StandardManage/Detail/86620/)
 * [信息技术 开源治理 第5部分：开源贡献者评估模型](https://www.ttbz.org.cn/StandardManage/Detail/101704/)
+* [信息技术 开源 术语与综述](https://www.ttbz.org.cn/StandardManage/Detail/86618/)
+* [信息技术 开源 元数据通用要求](https://www.ttbz.org.cn/StandardManage/Detail/101706/)
 
 <div align=center>
 <img src="https://github.com/kaiyuanshe/ONES/assets/15010826/e9123d98-fd15-4d37-83a6-4bcf1b1e6d94" width="600px">
 </div>
+
+下面是上述标准的详细全文，欢迎大家参阅与反馈意见（我们会在新的版本迭代中持续更新）：
 
 * [《信息技术 开源 术语与综述》](https://github.com/kaiyuanshe/ONES/wiki/1269-Terminology-and-overview)
 * 《信息技术 开源 元数据通用要求》
