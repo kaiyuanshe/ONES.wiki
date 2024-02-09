@@ -21,7 +21,7 @@ Welcome to the ONES Group wiki!
 * 《信息技术 开源 元数据通用要求》
 * [《信息技术 开源治理 第 1 部分：总体框架》](https://github.com/kaiyuanshe/ONES/wiki/1270.1-Overall-framework)
 * 《信息技术 开源治理 第 2 部分：企业治理评估模型》
-* 《信息技术 开源治理 第 3 部分：社区治理与运营》
+* [《信息技术 开源治理 第 3 部分：社区治理与运营》](https://github.com/kaiyuanshe/ONES/wiki/1270.3-Community-governance)
 * 《信息技术 开源治理 第 4 部分：项目评估模型》
 * 《信息技术 开源治理 第 5 部分：开源贡献者评价模型》
 * [OpenRank 知识汇总](https://github.com/kaiyuanshe/ONES/wiki/Everything-You-Need-To-Know-About-OpenRank)
